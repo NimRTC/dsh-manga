@@ -1,0 +1,18 @@
+﻿{
+    "publishConfig":  {
+                          "access":  "public"
+                      },
+    "description":  "DSH manga video pipeline: comic short-video workflow with storyboard, voiceover and per-shot QA. Name reserved; first release in development.",
+    "homepage":  "https://github.com/NimRTC/dsh-manga",
+    "version":  "0.0.0",
+    "bugs":  {
+                 "url":  "https://github.com/NimRTC/dsh-manga/issues"
+             },
+    "name":  "@runshine/dsh-manga",
+    "main":  "index.js",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/NimRTC/dsh-manga.git"
+                   },
+    "license":  "MIT"
+}
